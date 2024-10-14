@@ -44,7 +44,7 @@ Entonces, se puede decir que Docker utiliza contenedores, que son como pequeños
 
 ![image](https://github.com/user-attachments/assets/8f3bf787-0a71-436b-8582-50d35094565f)
 
-## Bibliografía
+# Bibliografía
 - Amazon Web Services. (s.f.). ¿Qué es un hipervisor? Obtenido de https://aws.amazon.com/es/what-is/hypervisor/
 - De Feza, I., Arcea, P., Belda, R., & Guerria, J. C. (2021). Uso de contenedores Docker en el entorno educativo. Obtenido de http://ocs.editorial.upv.es/index.php/INRED/INRED2021/paper/viewFile/13800/6468
 - León Díaz, J. C. (2023). Aplicación de Docker en la virtualización. Obtenido de https://repository.unad.edu.co/bitstream/handle/10596/59287/jcleondi.pdf?sequence=1&isAllowed=y
