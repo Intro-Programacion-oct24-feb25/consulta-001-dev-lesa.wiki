@@ -14,12 +14,12 @@ A diferencia de las máquinas virtuales, que requieren un sistema operativo comp
 
 ![image](https://github.com/user-attachments/assets/c2aaef92-950d-432d-b6cf-4432490af95a)
 
-## ¿Qué es Docker?
+# ¿Qué es Docker?
 **Docker** es una plataforma de código abierto que permite empaquetar aplicaciones y todas sus dependencias en contenedores, facilitando su ejecución en cualquier entorno. Sus ventajas clave incluyen la eficiencia en el uso de recursos y la portabilidad, lo que ha impulsado su adopción en la industria tecnológica.
 
 Los servicios de contenedores o Containers as a Service (CaaS) son servicios gestionados en la nube que administran el ciclo de vida de los contenedores. ([Oracle](https://www.oracle.com/mx/cloud/cloud-native/container-registry/what-is-docker/))
 
-### Imágenes en Docker
+## Imágenes en Docker
 En Docker hay algo denominado **imágenes**. Una imagen de Docker es como una plantilla o un "blueprint" que contiene todo lo necesario para ejecutar una aplicación. Estas imágenes incluyen:
 
 - El código de la aplicación.
